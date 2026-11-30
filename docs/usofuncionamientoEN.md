@@ -1,6 +1,6 @@
 # How HTML Is Used and How It Works EN
 ## Uses of HTML
-<img src="/Users/adrianlopezruiz/Desktop/ASIR/2ºASIR/Servicios de red e internet/1 TRIMESTRE/RA3html/img/usohtml.jpg">
+![alt text](<img/usohtml.jpg>)
 HTML is responsible for structuring content, making it accessible on different devices, and serving as a foundation for working with other languages such as CSS or JavaScript.
 
 An HTML document allows us to:
@@ -11,7 +11,7 @@ An HTML document allows us to:
 - Define forms to capture user data.
 - Establish the semantic structure that search engines analyze.
 ## How HTML Works
-<img src="/Users/adrianlopezruiz/Desktop/ASIR/2ºASIR/Servicios de red e internet/1 TRIMESTRE/RA3html/img/funcionamientohtml.png">
+![alt text](<img/funcionamientohtml.png>)
 
 HTML (*HyperText Markup Language*) is the language used to create and structure the content of a web page. It works by using tags that tell the browser which elements to display and how they are organized within the page.
 

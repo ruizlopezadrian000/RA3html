@@ -11,7 +11,7 @@ Markup (Marcado): aquí reside la función principal de HTML. No es un lenguaje 
 Language (Lenguaje): como cualquier lenguaje, HTML posee su propia sintaxis, vocabulario y reglas que deben seguirse para que los navegadores puedan interpretarlo correctamente.
 Para comprender qué significa HTML se puede recurrir a la analogía de la construcción de una casa para la que se necesitan planos detallados que definan la estructura básica: los cimientos, la ubicación de las paredes, las puertas y las ventanas. Este plano estructural es el equivalente al HTML en el mundo web. No se ocupa de cómo de bonita es la casa (el color de las paredes, el estilo de los muebles, etc.), sino de dónde va cada elemento fundamental. [1][2]
 
-<img src="/Users/adrianlopezruiz/Desktop/ASIR/2ºASIR/Servicios de red e internet/1 TRIMESTRE/RA3html/img/Introducción_qué_es.png">
+![alt text](<img/Introducción_qué_es.png>)
 
 ## ¿Para qué sirve HTML?
 

@@ -1,5 +1,5 @@
 # Guía de uso de HTML ES
-<img src="/Users/adrianlopezruiz/Desktop/ASIR/2ºASIR/Servicios de red e internet/1 TRIMESTRE/RA3html/img/guia.png" width="300" margin="auto">
+![alt text](<img/guia.png>)
 
 Bienvenido a esta guía de uso de HTML.
 
