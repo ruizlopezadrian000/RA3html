@@ -39,7 +39,3 @@ el contenido de una página web mediante etiquetas.
 | Uso y funcionamiento | Cómo se escribe HTML y cómo lo interpreta el navegador. |
 | Estructura HTML | Etiquetas, enlaces, imágenes y listas. |
 | Conclusiones | Lo aprendido y posibles mejoras futuras. |
-
-## :material-magnify: Buscar información
-
-Utiliza el buscador de la parte superior para localizar rápidamente conceptos, etiquetas o apartados de esta guía.
