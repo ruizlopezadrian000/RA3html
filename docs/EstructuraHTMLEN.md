@@ -175,9 +175,6 @@ The difference is that each entry in the list has two parts:
 
 1. https://www.uv.es/jbosch/PDF/Curso%20de%20HTML.pdf
 
-**Web References:**
-
-1. https://www.uv.es/jbosch/PDF/Curso%20de%20HTML.pdf
 2. https://www.manualweb.net/html/enlaces-html/
 
 ## :material-tag-multiple: Most common HTML tags

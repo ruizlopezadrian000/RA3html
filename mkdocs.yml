@@ -1,6 +1,6 @@
 site_name: Guía básica de HTML
 site_url: https://ruizlopezadrian000.github.io/RA3html/
-site_description: Guía básica para aprender HTML desde cero.
+site_description: Guía básica para aprender HTML.
 
 theme:
   name: material
@@ -24,7 +24,7 @@ plugins:
 
 nav:
   - Inicio:
-      - Español: indexES.md
+      - Español: index.md
       - English: indexEN.md
   - Introducción:
       - Español: IntroduccionES.md

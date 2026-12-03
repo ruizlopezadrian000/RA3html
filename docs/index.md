@@ -40,4 +40,4 @@ el contenido de una página web mediante etiquetas.
 | Estructura HTML | Etiquetas, enlaces, imágenes y listas. |
 | Conclusiones | Lo aprendido y posibles mejoras futuras. |
 
-## Proyecto realizado por: Gonzalo de la Calle Sandubete y Adrián López Ruiz
+## Proyecto realizado por: Gonzalo de la Calle Sandubete y Adrián López Ruiz.
