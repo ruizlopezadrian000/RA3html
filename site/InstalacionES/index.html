@@ -1,0 +1,1412 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Guía básica para aprender HTML desde cero.">
+      
+      
+      
+        <link rel="canonical" href="https://ruizlopezadrian000.github.io/RA3html/InstalacionES/">
+      
+      
+        <link rel="prev" href="../IntroduccionEN/">
+      
+      
+        <link rel="next" href="../InstalacionEN/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Español - Guía básica de HTML</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="amber">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#instalacion-y-requisitos-es" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href=".." title="Guía básica de HTML" class="md-header__button md-logo" aria-label="Guía básica de HTML" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12 17.56 4.07-1.13.55-6.1H9.38L9.2 8.3h7.6l.2-1.99H7l.56 6.01h6.89l-.23 2.58-2.22.6-2.22-.6-.14-1.66h-2l.29 3.19zM4.07 3h15.86L18.5 19.2 12 21l-6.5-1.8z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Guía básica de HTML
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Español
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="amber"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Pestañas" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../indexES.md" class="md-tabs__link">
+          
+  
+  
+  Inicio
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../IntroduccionES/" class="md-tabs__link">
+          
+  
+  
+  Introducción
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="./" class="md-tabs__link">
+          
+  
+  
+  Instalación y requisitos
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../usofuncionamientoES/" class="md-tabs__link">
+          
+  
+  
+  Uso y funcionamiento
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../EstructuraHTMLES/" class="md-tabs__link">
+          
+  
+  
+  Estructura HTML
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../conclusionesES/" class="md-tabs__link">
+          
+  
+  
+  Conclusiones
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Guía básica de HTML" class="md-nav__button md-logo" aria-label="Guía básica de HTML" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12 17.56 4.07-1.13.55-6.1H9.38L9.2 8.3h7.6l.2-1.99H7l.56 6.01h6.89l-.23 2.58-2.22.6-2.22-.6-.14-1.66h-2l.29 3.19zM4.07 3h15.86L18.5 19.2 12 21l-6.5-1.8z"/></svg>
+
+    </a>
+    Guía básica de HTML
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Inicio
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../indexES.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Español
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../indexEN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    English
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introducción
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Introducción
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../IntroduccionES/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Español
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../IntroduccionEN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    English
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Instalación y requisitos
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Instalación y requisitos
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Español
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Español
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tipos-de-editores" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tipos de editores
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#instalacion-de-visual-studio-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Instalación de Visual Studio Code
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#extensiones-recomendadas-de-visual-studio-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Extensiones recomendadas de Visual Studio Code
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#problemas-comunes-de-visual-studio-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Problemas comunes de Visual Studio Code
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#webgrafia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Webgrafía
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../InstalacionEN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    English
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Uso y funcionamiento
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Uso y funcionamiento
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../usofuncionamientoES/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Español
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../usofuncionamientoEN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    English
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Estructura HTML
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Estructura HTML
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../EstructuraHTMLES/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Español
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../EstructuraHTMLEN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    English
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Conclusiones
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Conclusiones
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../conclusionesES/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Español
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../conclusionesEN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    English
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tipos-de-editores" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tipos de editores
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#instalacion-de-visual-studio-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Instalación de Visual Studio Code
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#extensiones-recomendadas-de-visual-studio-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Extensiones recomendadas de Visual Studio Code
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#problemas-comunes-de-visual-studio-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Problemas comunes de Visual Studio Code
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#webgrafia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Webgrafía
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="instalacion-y-requisitos-es">INSTALACIÓN Y REQUISITOS ES<a class="headerlink" href="#instalacion-y-requisitos-es" title="Permanent link">&para;</a></h1>
+<h2 id="tipos-de-editores">Tipos de editores<a class="headerlink" href="#tipos-de-editores" title="Permanent link">&para;</a></h2>
+<p>Editores más conocidos:</p>
+<p><strong>-Visual Studio Code (VS Code)</strong> es un editor de código abierto gratuito desarrollado por Microsoft. Es compatible con una amplia gama de lenguajes de programación, incluyendo HTML o Python, como también plataformas.</p>
+<p>Aspectos clave:</p>
+<ul>
+<li>Compatible con una amplia gama de lenguajes de programación.</li>
+<li>Ofrece una gran cantidad de extensiones para agregar funcionalidades.</li>
+<li>La funcionalidad IntelliSense te permite obtener sugerencias de autocompletado en base a los tipos de variables, funciones, etc.</li>
+<li>Compatibilidad con Git.</li>
+</ul>
+<p><img alt="alt text" src="../img/Imagen%20VisualStudioCodeInstalacion.png" /></p>
+<p><strong>-Sublime Text</strong> es un editor de código abierto gratuito desarrollado por Jon Skinner. Fue lanzado en 2008 y, desde entonces, ha ganado gran popularidad entre los desarrolladores por ser un editor potente y versátil, además de ser una buena opción para aquellos que necesitan una herramienta de alto rendimiento. Se puede descargar gratuitamente u obtener la licencia de pago para un uso más profesional.</p>
+<p>Aspectos clave:</p>
+<ul>
+<li>Multitud de atajos de teclado que agilizan el trabajo.</li>
+<li>Sistema de pantallas múltiples que permite trabajar con varios documentos a la vez.</li>
+<li>Cuenta con numerosos plugins.</li>
+<li>Su resultado de sintaxis es uno de los mejores del mercado.</li>
+<li>Consume pocos recursos.</li>
+</ul>
+<p><img alt="alt text" src="../img/SublimeTextInstalacion.webp" /></p>
+<p><strong>-Notepad++</strong> es un editor de código abierto gratuito lanzado en 2003. Es simple y fácil de usar por su interfaz minimalista e intuitiva, por lo que es una buena opción para principales; además de ofrecer una buena variedad de funciones básicas como también avanzadas (autocompletado, división de pantallas, etc).</p>
+<p>Aspectos clave:</p>
+<ul>
+<li>Amplia compatibilidad con formatos de archivo, lenguajes de programación y sistemas operativos.</li>
+<li>Rapidez en la carga de archivos por su ligereza.</li>
+<li>Posibilidad de personalizar atajos de teclado.</li>
+</ul>
+<p><img alt="alt text" src="../img/Notepad%2B%2B_Logo.svg.webp" /></p>
+<p><strong>-Atom</strong> es un editor de código abierto desarrollado por GitHub en 2015. A pesar de ser una herramienta reciente, ha logrado posicionarse como uno de los mejores editores de HTML.</p>
+<p>Aspectos clave:</p>
+<ul>
+<li>Integración completa con GitHub.</li>
+<li>Puedes trabajar con múltiples ventanas a la vez.</li>
+<li>El paquete Teletype te permite trabajar con tu equipo en tiempo real. [1]</li>
+</ul>
+<p><img alt="alt text" src="../img/Atom_1.0_icon.png" /></p>
+<h2 id="instalacion-de-visual-studio-code">Instalación de Visual Studio Code<a class="headerlink" href="#instalacion-de-visual-studio-code" title="Permanent link">&para;</a></h2>
+<p>Paso 1: para instalarlo tenemos que ir al sitio web oficial de Visual Studio Code y descargamos la versión adecuada para nuestro equipo.</p>
+<p>Paso 2: hacemos click cuando se instale y nos saldrá esto. Le damos a "Acepto el acuerdo" y "Siguiente".
+<img alt="alt text" src="../img/CapturaInstalacion2.png" /></p>
+<p>Paso 3: seleccionamos la carpeta y le damos a "Siguiente"
+<img alt="alt text" src="../img/CapturaInstalacion3.png" /></p>
+<p>Paso 4: seleccionamos la carpeta y le damos a "Siguiente"
+<img alt="alt text" src="../img/CapturaInstalacion.4.png" /></p>
+<p>Paso 5: seleccionamos lo mismo que se ve en la imagen y le damos a "Siguiente"
+<img alt="alt text" src="../img/CapturaInstalacion.5.png" /></p>
+<p>Paso 6: seleccionamos "Instalar"
+<img alt="alt text" src="../img/CapturaInstalacion.6.png" /></p>
+<p>Paso 7: seleccionamos "Finalizar"
+<img alt="alt text" src="../img/CapturaInstalacion.4.png" /></p>
+<p>Paso 8: ya estaría listo [4]
+<img alt="alt text" src="../img/CapturaInstalacion.4.png" /></p>
+<h2 id="extensiones-recomendadas-de-visual-studio-code">Extensiones recomendadas de Visual Studio Code<a class="headerlink" href="#extensiones-recomendadas-de-visual-studio-code" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p><strong>Live Server</strong>, crea un servidor web local para que puedas escribir código y cada que guardes los cambios verás los resultados en el navegador en automático.</p>
+</li>
+<li>
+<p><strong>Emmet</strong>, es la extensión más útil que existe para escribir HTML, ya que estos lenguajes se caracterizan porque hay que escribir mucho código y emmet nos da atajos sencillos de recordar para escribir HTML super rápido.</p>
+</li>
+<li>
+<p><strong>Live Share</strong>, convierte Visual Studio Code en un Google Docs porque puedes tener a todo tu equipo trabajando en el mismo proyecto. Verás el cursor de cada uno para saber que están trabajando.</p>
+</li>
+<li>
+<p><strong>CodeSnap</strong>, te ayuda a compartir tu código como imagen que se vea atractiva. Por ejemplo, si tienes que hacer una presentación con diapositivas que incluya extractos de código.</p>
+</li>
+<li>
+<p><strong>Auto Rename Tag</strong>, simplifica la edición de HTML. Cuando renombras una etiqueta HTML (por ejemplo, cambias un div a section), esta extensión renombra automáticamente la etiqueta de cierre correspondiente. Esto evita errores comunes de etiquetas no coincidentes y acelera la refactorización de tu marcado HTML. Es una pequeña característica que ofrece una gran mejora en la productividad para el desarrollo web. [2] [3]</p>
+</li>
+</ul>
+<h2 id="problemas-comunes-de-visual-studio-code">Problemas comunes de Visual Studio Code<a class="headerlink" href="#problemas-comunes-de-visual-studio-code" title="Permanent link">&para;</a></h2>
+<p><strong>-Problema de conectividad durante la descarga</strong>
+Estos errores suelen producirse cuando el instalador de Visual Studio experimenta problemas que afectan a la conexión a Internet durante la descarga de los componentes necesarios. Cuando reciba uno de estos mensajes de error, pruebe a reinstalar Visual Studio cuando mejore la conexión a Internet. Si sigue experimentando este error, pruebe los métodos siguientes:</p>
+<ul>
+<li>
+<p>Instale Visual Studio desde otro origen.</p>
+</li>
+<li>
+<p>Instale Visual Studio mediante el modificador layout o un archivo ISO. Para más información sobre cómo hacer esto, consulte Instalar Visual Studio 2015.</p>
+</li>
+</ul>
+<p><strong>-Acceso denegado</strong>
+Este error se produce cuando Visual Studio no puede acceder a uno o más de los archivos de instalación necesarios. Este error puede producirse por cualquiera de los motivos siguientes:</p>
+<ul>
+<li>
+<p>Un proceso externo, como una aplicación antivirus o antimalware, ha bloqueado un archivo de instalación de Visual Studio al mismo tiempo que Visual Studio intentaba instalarlo. Para evitar este problema, coordínese con el administrador del sistema u otro profesional de TI para asegurarse de que estos procesos no bloqueen los archivos de Visual Studio.</p>
+</li>
+<li>
+<p>El usuario que intenta instalar Visual Studio no dispone de credenciales de administrador en el equipo. Para instalar Visual Studio correctamente, debe haber iniciado sesión como administrador.</p>
+</li>
+<li>
+<p>Los permisos en algunos subárboles del Registro pueden impedir la instalación correcta de Visual Studio. Para solucionar este problema, consulte Resolver errores de configuración utilizando la herramienta SubInACL.</p>
+</li>
+</ul>
+<p><strong>-Caché o ISO de instalación dañado</strong>
+- Este error suele producirse cuando un archivo relacionado con la instalación se daña. Puede experimentar este error al instalar Visual Studio mediante una imagen ISO o un DVD grabado a partir de una imagen ISO. También podría experimentar este error durante una reparación de Visual Studio. [5]</p>
+<h2 id="webgrafia">Webgrafía<a class="headerlink" href="#webgrafia" title="Permanent link">&para;</a></h2>
+<p>https://www.arsys.es/blog/mejores-editores-html-ide#tree-5 [1]</p>
+<p>https://ed.team/blog/las-7-mejores-extensiones-para-comenzar-con-vscode [2]</p>
+<p>https://www.arsys.es/blog/extensiones-vscode [3]</p>
+<p>https://learn.microsoft.com/es-es/visualstudio/install/install-visual-studio?view=visualstudio [4]</p>
+<p>https://learn.microsoft.com/es-es/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup [5]</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.top", "navigation.sections", "search.suggest", "search.highlight", "content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>
