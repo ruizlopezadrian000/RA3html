@@ -117,13 +117,12 @@ This error occurs when Visual Studio cannot access one or more of the required i
 - This error usually occurs when an installation-related file becomes corrupted. You may experience this problem when installing Visual Studio using an ISO image or a DVD created from an ISO image. It can also occur while repairing an existing Visual Studio installation. [5]
 
 ## Web References
+[1: https://www.arsys.es/blog/mejores-editores-html-ide#tree-5](https://www.arsys.es/blog/mejores-editores-html-ide#tree-5)
 
-[1] https://www.arsys.es/blog/mejores-editores-html-ide#tree-5
+[2: https://ed.team/blog/las-7-mejores-extensiones-para-comenzar-con-vscode](https://ed.team/blog/las-7-mejores-extensiones-para-comenzar-con-vscode)
 
-[2] https://ed.team/blog/las-7-mejores-extensiones-para-comenzar-con-vscode
+[3: https://www.arsys.es/blog/extensiones-vscode](https://www.arsys.es/blog/extensiones-vscode)
 
-[3] https://www.arsys.es/blog/extensiones-vscode
+[4: https://learn.microsoft.com/es-es/visualstudio/install/install-visual-studio?view=visualstudio](https://learn.microsoft.com/es-es/visualstudio/install/install-visual-studio?view=visualstudio)
 
-[4] https://learn.microsoft.com/es-es/visualstudio/install/install-visual-studio?view=visualstudio
-
-[5] https://learn.microsoft.com/es-es/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup
+[5: https://learn.microsoft.com/es-es/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup ](https://learn.microsoft.com/es-es/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup )

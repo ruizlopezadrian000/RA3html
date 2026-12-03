@@ -44,6 +44,9 @@ HTML se puede combinar con otros lenguajes para mejorar el funcionamiento y la a
 - **CSS:** se utiliza para controlar su apariencia, como los colores, tamaños, fuentes y distribución de los elementos.
 - **JavaScript:** permite añadir interactividad y funciones dinámicas a la página web. [3]
 ### Fuentes Bibliográficas:
- - 1: https://universidadeuropea.com/blog/que-es-html/
- - 2: https://developer.mozilla.org/es/docs/Web/HTML
-- 3: https://developer.mozilla.org/es/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax
+
+[1: https://universidadeuropea.com/blog/que-es-html/](https://universidadeuropea.com/blog/que-es-html/)
+
+[2: https://developer.mozilla.org/es/docs/Web/HTML](https://developer.mozilla.org/es/docs/Web/HTML)
+
+[3: https://developer.mozilla.org/es/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax](https://developer.mozilla.org/es/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax)

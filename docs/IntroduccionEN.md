@@ -76,12 +76,12 @@ The most commonly used tags are:
 
 ## Web References
 
-[1] https://www.unir.net/revista/ingenieria/que-es-html/
+[1: https://www.unir.net/revista/ingenieria/que-es-html/](https://www.unir.net/revista/ingenieria/que-es-html/)
 
-[2] https://universidadeuropea.com/blog/que-es-html/
+[2: https://universidadeuropea.com/blog/que-es-html/](https://universidadeuropea.com/blog/que-es-html/)
 
-[3] https://www.eaemadrid.com/es/blog/que-es-html
+[3: https://www.eaemadrid.com/es/blog/que-es-html](https://www.eaemadrid.com/es/blog/que-es-html)
 
-[4] https://div.zone/es/docs/html/historia-de-html
+[4: https://div.zone/es/docs/html/historia-de-html](https://div.zone/es/docs/html/historia-de-html)
 
-[5] https://sernagrp.com/blog/html/
+[5: https://sernagrp.com/blog/html/](https://sernagrp.com/blog/html/)

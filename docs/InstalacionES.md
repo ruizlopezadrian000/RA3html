@@ -108,12 +108,12 @@ Este error se produce cuando Visual Studio no puede acceder a uno o más de los 
 
 
 ## Webgrafía
-https://www.arsys.es/blog/mejores-editores-html-ide#tree-5 [1]
+[1: https://www.arsys.es/blog/mejores-editores-html-ide#tree-5](https://www.arsys.es/blog/mejores-editores-html-ide#tree-5)
 
-https://ed.team/blog/las-7-mejores-extensiones-para-comenzar-con-vscode [2]
+[2: https://ed.team/blog/las-7-mejores-extensiones-para-comenzar-con-vscode](https://ed.team/blog/las-7-mejores-extensiones-para-comenzar-con-vscode)
 
-https://www.arsys.es/blog/extensiones-vscode [3]
+[3: https://www.arsys.es/blog/extensiones-vscode](https://www.arsys.es/blog/extensiones-vscode)
 
-https://learn.microsoft.com/es-es/visualstudio/install/install-visual-studio?view=visualstudio [4]
+[4: https://learn.microsoft.com/es-es/visualstudio/install/install-visual-studio?view=visualstudio](https://learn.microsoft.com/es-es/visualstudio/install/install-visual-studio?view=visualstudio)
 
-https://learn.microsoft.com/es-es/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup [5]
+[5: https://learn.microsoft.com/es-es/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup ](https://learn.microsoft.com/es-es/troubleshoot/developer/visualstudio/installation/issues-workarounds-visual-studio-setup )
