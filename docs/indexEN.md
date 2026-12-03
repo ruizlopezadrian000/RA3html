@@ -38,3 +38,5 @@ the content of a web page by means of tags.
 | Usage and operation | How HTML is written and interpreted by the browser. |
 | HTML structure | Tags, links, images and lists. |
 | Conclusions | What we learned and possible future improvements. |
+
+## Project carried out by: Gonzalo de la Calle Sandubete and Adrián López Ruiz.
