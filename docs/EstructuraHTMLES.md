@@ -122,8 +122,7 @@ El tercer elemento son las listas de definiciones. Se utilizan para hacer glosar
     </DL>
 [1]
 ## Fuentes Bibliográficas
-[1:] (https://www.uv.es/jbosch/PDF/Curso%20de%20HTML.pdf)
-
+<a href="https://www.uv.es/jbosch/PDF/Curso%20de%20HTML.pdf">1: </a>
 [2:] (https://www.manualweb.net/html/enlaces-html/)
 
 ## :material-tag-multiple: Etiquetas HTML más utilizadas
